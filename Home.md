@@ -1,5 +1,5 @@
 # Latent Tree Language Model (LTLM)
-LTLM discovers the hidden tree structure
+LTLM discovers the tree structure of word roles hidden in the text.
 
 # Training
 
