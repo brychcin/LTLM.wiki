@@ -16,7 +16,7 @@ To infer the tree for a given sentence you need to follow these steps:
 
 2. Create instace of inferencer:
 
-    There are two types of inference. The first _exact_ inference guarantee to find the most probable tree, but is quite slow. The second _pseudo_ inference finds sub-optimal solution, but is much faster. Note that inferencer needs to know max. possible length of sentence in advance.
+    There are two types of inference. The first _exact_ inference guarantees to find the most probable tree, but is quite slow. The second _pseudo_ inference finds sub-optimal solution, but is much faster. Note that inferencer needs to know max. possible length of sentence in advance.
 
     for bigram exact inference use:
     `Inferencer inferencer = new ExactInferencer2gram(ltlm, SENTENCE_MAX_LENGTH);`
